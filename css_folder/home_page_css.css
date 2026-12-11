@@ -148,7 +148,7 @@ section {
     font-family: Arial, Helvetica, sans-serif;
     max-width: 650px;
     margin: 0 0 16px;
-    font-size: clamp(17px, 2vw, 20px);
+    font-size: clamp(25px, 2vw, 70px);
     font-weight: 400;
     line-height: 1.7;
 }
@@ -214,7 +214,7 @@ section {
     max-width: 700px;
     margin: 0 0 14px;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 400;
     line-height: 1.6;
 }
@@ -244,7 +244,7 @@ section {
     max-width: 680px;
     margin: 0 auto;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 400;
     line-height: 1.75;
 }
