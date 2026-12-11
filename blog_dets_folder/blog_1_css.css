@@ -178,7 +178,7 @@ body {
 
 .article-section--split .section-label {
     grid-column: 1 / -1;
-    margin-bottom: -20px;
+    margin-bottom: 8px;
 }
 
 .pull-quote {
