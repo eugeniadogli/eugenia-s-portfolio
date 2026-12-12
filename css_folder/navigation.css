@@ -64,6 +64,121 @@ nav {
     color: #008080;
 }
 
+.orbit-pair {
+    position: relative;
+    width: 105px;
+    height: 60px;
+    animation: orbit-float 2.6s ease-in-out infinite alternate;
+}
+
+.orbit-pair--dark {
+    --orbit-large-color: #008080;
+    --orbit-small-color: #ffffff;
+}
+
+.orbit-pair--light {
+    --orbit-large-color: #000000;
+    --orbit-small-color: #008080;
+}
+
+.orbit-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+.orbit-circle--large {
+    top: 0;
+    left: 5px;
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    background-color: var(--orbit-large-color);
+    animation: orbit-large-swap 6s ease-in-out infinite alternate;
+}
+
+.orbit-circle--small {
+    top: 9px;
+    left: 58px;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+    background-color: var(--orbit-small-color);
+    animation: orbit-small-swap 6s ease-in-out infinite alternate;
+}
+
+.orbit-circle--blend {
+    top: 0;
+    left: 5px;
+    z-index: 3;
+    width: 60px;
+    height: 60px;
+    background-color: var(--orbit-large-color);
+    opacity: 0.4;
+    animation: orbit-large-swap 6s ease-in-out infinite alternate;
+}
+
+@keyframes orbit-float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes orbit-large-swap {
+    0% {
+        transform: translateX(0);
+    }
+
+    5% {
+        transform: translateX(-5px);
+    }
+
+    95% {
+        transform: translateX(40px);
+    }
+
+    100% {
+        transform: translateX(35px);
+    }
+}
+
+@keyframes orbit-small-swap {
+    0% {
+        transform: translateX(0);
+    }
+
+    5% {
+        transform: translateX(5px);
+    }
+
+    95% {
+        transform: translateX(-58px);
+    }
+
+    100% {
+        transform: translateX(-53px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orbit-pair,
+    .orbit-circle {
+        animation: none;
+    }
+
+    .orbit-circle--large {
+        transform: translateX(5px);
+    }
+
+    .orbit-circle--small {
+        transform: translateX(58px);
+    }
+}
+
 @media (max-width: 700px) {
     nav {
         padding: 20px 14px;

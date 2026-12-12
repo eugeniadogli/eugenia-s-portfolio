@@ -8,13 +8,13 @@ body {
 }
 
 body.has-fade-in .fade-in-on-load {
-    animation: fade-in 1.5s ease both;
+    animation: fade-in 2.5s ease both;
 }
 
 body.has-fade-in .scroll-reveal {
     opacity: 0;
     transform: translateY(24px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
+    transition: opacity 2.5s ease, transform 2.5s ease;
 }
 
 body.has-fade-in .scroll-reveal.is-visible {
@@ -261,6 +261,18 @@ section {
     margin-bottom: 0;
 }
 
+.about-page-link {
+    color: #008080;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.about-page-link:hover,
+.about-page-link:focus-visible {
+    text-decoration: underline;
+}
+
 /* PURPOSE SECTION */
 #purpose {
     background-color: #008080;
@@ -356,31 +368,6 @@ section {
     font-size: 14px;
 }
 
-.star {
-    font-size: 60px;
-    color: #ffffff;
-    align-self: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: spin 3s infinite;
-}
-
-@keyframes spin {
-    0% {
-        transform: rotate(0deg);
-    }
-
-    33.33% {
-        transform: rotate(360deg);
-    }
-
-    100% {
-        transform: rotate(360deg);
-    }
-}
-
-
 /* MEDIA QUERY */
 
 /* This helps to make the page responsive on different screen sizes */
@@ -441,10 +428,6 @@ section {
 
     #expectations > div:last-child {
         margin-top: 30px;
-    }
-
-    .star {
-        align-self: center;
     }
 
     #welcome,

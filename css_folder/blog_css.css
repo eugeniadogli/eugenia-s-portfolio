@@ -16,6 +16,17 @@ body {
     padding: 64px max(7.5vw, 32px);
     background-color: #ffffff;
     border-bottom: 1px solid #d9dfe0;
+    animation: blog-intro-fade-in 2.5s ease both;
+}
+
+@keyframes blog-intro-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 .blog_intro::before {
@@ -250,26 +261,6 @@ body {
     color: #ffffff;
 }
 
-.blog-end-star {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #ffffff;
-    font-size: 60px;
-    animation: spin 3s infinite;
-}
-
-@keyframes spin {
-    0% {
-        transform: rotate(0deg);
-    }
-
-    33.33%,
-    100% {
-        transform: rotate(360deg);
-    }
-}
-
 @media (max-width: 700px) {
     .blog_intro {
         min-height: 300px;
@@ -371,10 +362,14 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .blog_intro {
+        animation: none;
+    }
+
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: 6s !important;
     }
 }

@@ -23,7 +23,7 @@ body {
     z-index: 1;
     max-width: 1152px;
     margin: 0 auto;
-    animation: gallery-fade-in 2s ease both;
+    animation: gallery-fade-in 2.5s ease both;
 }
 
 @keyframes gallery-fade-in {
@@ -188,26 +188,6 @@ body {
     justify-content: center;
     background-color: #f3f4f6;
     color: #000000;
-}
-
-.gallery-end .star {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #000000;
-    font-size: 60px;
-    animation: spin 3s infinite;
-}
-
-@keyframes spin {
-    0% {
-        transform: rotate(0deg);
-    }
-
-    33.33%,
-    100% {
-        transform: rotate(360deg);
-    }
 }
 
 @media (max-width: 768px) {
