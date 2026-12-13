@@ -117,6 +117,27 @@ section {
     text-transform: uppercase;
 }
 
+.name-careers {
+    display: flex;
+    max-width: calc(100% - 248px);
+    flex-wrap: wrap;
+    gap: 8px 12px;
+}
+
+.name-careers > span {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.career-separator {
+    color: #008080;
+}
+
+.name-careers > span:last-child .career-separator {
+    display: none;
+}
+
 .first-name {
     font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(74px, 15vw, 190px);
@@ -445,13 +466,28 @@ section {
     }
 
     .name-layout {
-        min-height: clamp(230px, 65vw, 300px);
+        display: grid;
+        min-height: 0;
+        grid-template-areas:
+            "first seal"
+            "last seal"
+            "careers careers";
+        grid-template-columns: minmax(0, 1fr) clamp(94px, 29vw, 136px);
+        align-items: start;
+        column-gap: 8px;
     }
 
     .portfolio-seal {
-        width: clamp(136px, 17.5vw, 180px);
+        position: relative;
+        top: auto;
+        right: auto;
+        grid-area: seal;
+        align-self: center;
+        justify-self: end;
+        width: 100%;
         gap: 5px;
         font-size: 8px;
+        transform: rotate(7deg);
     }
 
     .portfolio-seal strong {
@@ -463,11 +499,25 @@ section {
     }
 
     .first-name {
-        font-size: clamp(64px, 15vw, 105px);
+        grid-area: first;
+        font-size: clamp(42px, 12.5vw, 72px);
     }
 
     .last-name {
-        font-size: clamp(70px, 14vw, 100px);
+        grid-area: last;
+        font-size: clamp(48px, 13.5vw, 78px);
+    }
+
+    .name-careers {
+        grid-area: careers;
+        max-width: none;
+        flex-direction: column;
+        gap: 8px;
+        margin: 20px 0 0 8px;
+    }
+
+    .name-careers > span:last-child .career-separator {
+        display: inline;
     }
 
 }
