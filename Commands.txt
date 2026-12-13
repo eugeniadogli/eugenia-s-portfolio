@@ -46,3 +46,9 @@ git commit -m "Add art details page"
 git push
 
 git add blog_dets_folder/blog_1.html
+
+lol it's 13th Dec, about 3 months since I was doing this prpject
+and now realizing I can just do git add . to add all files at
+once without doing it 1 by 1
+
+git add .
