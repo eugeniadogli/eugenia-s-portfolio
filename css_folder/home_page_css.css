@@ -320,52 +320,33 @@ section {
     line-height: 1.75;
 }
 
-/* EXPECTATIONS AND CONTACT PART */
-#expectations {
-    background-color: #f3f4f6;
+.contact-card {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    margin: 32px auto 0;
+    padding: 24px 32px;
+    border-radius: 20px;
+    background-color: #ffffff;
     color: #000000;
-    padding: 80px 60px;
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
-}
-#expectations > div {
-    width: 30%;
+    text-align: center;
 }
 
-#expectations > div:first-child {
-    width: auto;
-    flex: 1;
-}
-
-#expectations h2,
-#expectations h3 {
-    margin: 0 0 14px;
+.contact-card h3 {
+    margin: 0 0 12px;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(27px, 3vw, 34px);
+    font-size: 28px;
     font-weight: 400;
     letter-spacing: -0.035em;
     line-height: 1.15;
 }
 
-#expectations p {
-    margin: 0 0 12px;
+.contact-card p {
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
     font-weight: 400;
     line-height: 1.7;
-}
-
-.expectation-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 2.5rem;
-    margin: 22px 0 0;
-    padding-left: 22px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: clamp(17px, 1.8vw, 20px);
-    font-weight: 700;
-    line-height: 1.5;
 }
 
 .home-end {
@@ -374,19 +355,6 @@ section {
     align-items: center;
     justify-content: center;
     background-color: #000000;
-}
-
-#expectations > div:last-child {
-    background-color: #83d1bf;
-    padding: 30px;
-}
-
-#expectations > div:last-child h3 {
-    font-size: 28px;
-}
-
-#expectations > div:last-child p {
-    font-size: 14px;
 }
 
 /* MEDIA QUERY */
@@ -439,21 +407,8 @@ section {
         padding: 60px 30px;
     }
 
-    #expectations {
-        flex-direction: column;
-    }
-
-    #expectations > div {
-        width: 100%;
-    }
-
-    #expectations > div:last-child {
-        margin-top: 30px;
-    }
-
     #welcome,
-    #about,
-    #expectations {
+    #about {
         padding: 60px 30px;
     }
 
